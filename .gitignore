@@ -1,0 +1,21 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- 模型产物 ----
+models/*.joblib
+models/*.pkl
+
+# ---- 数据 ----
+# 数据集体积较大（>100MB），默认不入库；如需复现请参考 README 获取
+# data/*.csv
+
+# ---- OS / IDE ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
