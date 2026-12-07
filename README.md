@@ -24,7 +24,6 @@
 - [快速开始](#-快速开始)
 - [模型说明](#-模型说明)
 - [数据集](#-数据集)
-- [Web 界面](#-web-界面)
 - [工程化设计](#-工程化设计)
 - [文档导航](#-文档导航)
 - [License](#-license)
@@ -134,14 +133,6 @@ python tests/test_model.py
 - **标签**：`diagnosis` 列，`M` = 恶性，`B` = 良性
 
 详见 [`docs/DATA.md`](docs/DATA.md)。
-
----
-
-## 🌐 Web 界面
-
-| 首页（特征录入） | 预测结果 |
-| :---: | :---: |
-| ![home](static/images/homepage1.png) | ![predict](static/images/predict.png) |
 
 ---
 
